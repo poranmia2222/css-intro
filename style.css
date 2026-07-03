@@ -1,0 +1,7 @@
+input{
+    padding: 10px 20px;
+    
+}
+input:focus{
+    padding: 15px 25px;
+}
